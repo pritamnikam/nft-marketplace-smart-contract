@@ -1,0 +1,13 @@
+require("@nomicfoundation/hardhat-toolbox");
+
+/** @type import('hardhat/config').HardhatUserConfig */
+module.exports = {
+  solidity: "0.8.24",
+  // Add the following networks property
+  networks: {
+    localhost: {
+      url: "http://0.0.0.0:3000/",
+      chainId: 31337,
+    },
+  },
+};
